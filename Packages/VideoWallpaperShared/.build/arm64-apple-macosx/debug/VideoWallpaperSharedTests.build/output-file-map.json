@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/primary.swiftdeps"
+  },
+  "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Tests/VideoWallpaperSharedTests/VideoWallpaperSharedTests.swift": {
+    "dependencies": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.d",
+    "object": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.swift.o",
+    "swiftmodule": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.swiftdeps",
+    "diagnostics": "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.dia"
+  }
+}

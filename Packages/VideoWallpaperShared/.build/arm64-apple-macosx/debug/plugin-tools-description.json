@@ -1,0 +1,602 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.xctest/Contents/MacOS/VideoWallpaperSharedPackageTests",
+      "packagePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared",
+      "productName" : "VideoWallpaperSharedPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.VideoWallpaperShared-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/sources",
+      "importPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Sources/VideoWallpaperShared/CompanionConstants.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VideoWallpaperShared",
+      "moduleOutputPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperShared.swiftmodule",
+      "objects" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/CompanionConstants.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/include/VideoWallpaperShared-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "videowallpapershared"
+      ],
+      "outputFileMapPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/CompanionConstants.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperShared.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Sources/VideoWallpaperShared/CompanionConstants.swift"
+      ],
+      "tempsPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.VideoWallpaperSharedPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/sources",
+      "importPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperSharedTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VideoWallpaperSharedPackageTests",
+      "moduleOutputPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperSharedPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/include/VideoWallpaperSharedPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "videowallpapershared"
+      ],
+      "outputFileMapPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperSharedPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.VideoWallpaperSharedTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/sources",
+      "importPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Tests/VideoWallpaperSharedTests/VideoWallpaperSharedTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperShared.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VideoWallpaperSharedTests",
+      "moduleOutputPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperSharedTests.swiftmodule",
+      "objects" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "videowallpapershared"
+      ],
+      "outputFileMapPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules/VideoWallpaperSharedTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Tests/VideoWallpaperSharedTests/VideoWallpaperSharedTests.swift"
+      ],
+      "tempsPath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "VideoWallpaperShared" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VideoWallpaperShared",
+      "-package-name",
+      "videowallpapershared",
+      "-c",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Sources/VideoWallpaperShared/CompanionConstants.swift",
+      "-I",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/include/VideoWallpaperShared-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "videowallpapershared",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "VideoWallpaperSharedPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VideoWallpaperSharedPackageTests",
+      "-package-name",
+      "videowallpapershared",
+      "-c",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/include/VideoWallpaperSharedPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "videowallpapershared",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "VideoWallpaperSharedTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VideoWallpaperSharedTests",
+      "-package-name",
+      "videowallpapershared",
+      "-c",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Tests/VideoWallpaperSharedTests/VideoWallpaperSharedTests.swift",
+      "-I",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "videowallpapershared",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "VideoWallpaperShared" : [
+
+    ],
+    "VideoWallpaperSharedPackageTests" : [
+      "VideoWallpaperSharedTests",
+      "VideoWallpaperShared"
+    ],
+    "VideoWallpaperSharedTests" : [
+      "VideoWallpaperShared"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Sources/VideoWallpaperShared/CompanionConstants.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/sources"
+    },
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/sources"
+    },
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperShared.build/CompanionConstants.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/VideoWallpaperSharedTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/Tests/VideoWallpaperSharedTests/VideoWallpaperSharedTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/VideoWallpaperSharedTests.build/sources"
+    },
+    "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/sixblack/code/App/VideoWallpaper/Packages/VideoWallpaperShared/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

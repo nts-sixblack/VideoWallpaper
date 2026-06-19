@@ -1,0 +1,33 @@
+{
+  "originHash" : "bd94730182643ead6ffbbe1af882fd9b9aadb8757884440c9cf5b81bf5cbc849",
+  "pins" : [
+    {
+      "identity" : "busq",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Blunder-Busq/Busq.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "82fd4d79db05c62cba435c4708d861815f4db8ef"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser",
+      "state" : {
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
+      }
+    },
+    {
+      "identity" : "zipfoundation",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/weichsel/ZIPFoundation.git",
+      "state" : {
+        "revision" : "22787ffb59de99e5dc1fbfe80b19c97a904ad48d",
+        "version" : "0.9.20"
+      }
+    }
+  ],
+  "version" : 3
+}
